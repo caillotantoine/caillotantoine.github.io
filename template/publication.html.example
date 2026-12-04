@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}} — Antoine CAILLOT</title>
+  <meta name="description" content="{{SUMMARY}}">
+  <link rel="canonical" href="{{PAGE_URL}}">
+  <meta name="citation_title" content="{{TITLE}}">
+  <!-- Repeat citation_author for every author, in publication order. -->
+  <meta name="citation_author" content="{{AUTHOR_1}}">
+  <meta name="citation_publication_date" content="{{YEAR}}">
+  <meta name="citation_doi" content="{{DOI}}">
+  <!-- Use citation_journal_title OR citation_conference_title, as appropriate. -->
+  <meta name="citation_journal_title" content="{{VENUE}}">
+  <!-- Add citation_pdf_url only for a verified, publicly accessible direct PDF. -->
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{SUMMARY}}">
+  <meta property="og:url" content="{{PAGE_URL}}">
+  <!-- Add og:image and twitter:card when a suitable public image exists. -->
+  <link rel="stylesheet" href="./style/reset.css">
+  <link rel="stylesheet" href="./style/colors.css">
+  <link rel="stylesheet" href="./style/index.css">
+  <link rel="stylesheet" href="./style/style.css">
+  <link rel="stylesheet" href="./style/publication.css">
+  <script src="./script/base.js" defer></script>
+  <script src="./script/publication.js" defer></script>
+</head>
+<body>
+  <div id="header"></div>
+  <main class="publication-page">
+    <article>
+      <header class="paper-heading">
+        <p class="paper-venue">{{VENUE}} · {{YEAR}}</p>
+        <h1>{{TITLE}}</h1>
+        <p class="paper-authors">{{AUTHORS}}</p>
+        <p class="paper-affiliations">{{AFFILIATIONS_AT_PUBLICATION}}</p>
+        <nav class="paper-links" aria-label="Publication resources">
+          <a href="{{PAPER_URL}}">Paper</a>
+          <a href="https://doi.org/{{DOI}}">DOI</a>
+          <!-- Add Code, Dataset, Video, Slides only when available. -->
+        </nav>
+        <p class="paper-summary">{{SUMMARY}}</p>
+      </header>
+      <!-- Optional hero figure: use a real figure with descriptive alt text and caption. -->
+      <section><h2>Abstract</h2><p>{{ABSTRACT}}</p></section>
+      <section><h2>Key contributions</h2><ul><li>{{CONTRIBUTION}}</li></ul></section>
+      <section><h2>Method and experiments</h2><p>{{METHOD}}</p></section>
+      <section><h2>Results and limitations</h2><p>{{RESULTS}}</p></section>
+      <!-- Optional: Reproducibility, data, videos, related work. -->
+      <!-- Date any post-publication updates and distinguish them from the original paper. -->
+      <section><h2>Citation</h2><button type="button" data-copy-bibtex>Copy BibTeX</button>
+        <span role="status" data-copy-status></span>
+        <pre id="paper-bibtex">{{BIBTEX}}</pre>
+      </section>
+      <p><a href="research.html">Back to Research</a></p>
+    </article>
+  </main>
+  <div id="footer"></div>
+</body>
+</html>
